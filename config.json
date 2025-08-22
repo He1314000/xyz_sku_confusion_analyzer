@@ -1,0 +1,6 @@
+{
+  "dimension_tolerance": 50.0,
+  "level1_threshold": 150.0,
+  "level2_threshold": 200.0,
+  "level3_threshold": 300.0
+}
